@@ -1,0 +1,58 @@
+module.exports = [
+  {
+    userEmail: 'demo@music4u.in',
+    name: 'Late Night Coding Mix',
+    description: 'Lo-fi, cafe jazz & calm audio tracks for uninterrupted coding flow',
+    platform: 'audio', is_public: true,
+    songNames: ['Midnight Rain Lo-Fi', 'Coffee & Code (Tape Edit)', 'Tokyo Rain 3AM', 'Starlight Horizon', 'Raat Ki Baarish (Sleep Mix)'],
+  },
+  {
+    userEmail: 'demo@music4u.in',
+    name: 'Bollywood & Workout Boost',
+    description: 'High-energy Hindi hits, phonk & heavy bass drops',
+    platform: 'audio', is_public: true,
+    songNames: ['Afghan Jalebi (Ya Baba)', 'High Heels Te Nachche', 'Neon Drift Phonk', 'Sitar & 808', 'Desi Beat Drop', 'Punjabi Bassline Anthem'],
+  },
+  {
+    userEmail: 'demo@music4u.in',
+    name: 'Weekend Podcasts & Tech Talks',
+    description: 'Curated tech, AI, startup and focus video podcasts',
+    platform: 'video', is_public: true,
+    videoIds: ['cdiD-9MMpb0', 'r6tH55syq0o', 'LG53Vxum0as', 'bUHFg8CZFws', '8jPQjjsBbIc'],
+  },
+  {
+    userEmail: 'demo@music4u.in',
+    name: 'Midnight Storytelling & Live Sets',
+    description: 'Gripping mysteries, Hindi kahaniyan & iconic Coke Studio performances',
+    platform: 'video', is_public: true,
+    videoIds: ['M7lc1UVf-VE', 'aqz-KE-bpKQ', 'YE7VzlLtp-4', 'tgbNymZ7vqY', '5Eqb_-j3FDA'],
+  },
+  {
+    userEmail: 'ananya@music4u.in',
+    name: 'Romantic Acoustic Evenings',
+    description: 'Soft Hindi ballads, indie duets & soulful Sufi tracks',
+    platform: 'audio', is_public: true,
+    songNames: ['Dil Ki Baatein (Acoustic)', 'Tere Bina (Indie Unplugged)', 'Monsoon Letters', 'Noor-e-Sufi', 'Shaam-e-Ghazal (Modern)'],
+  },
+  {
+    userEmail: 'ananya@music4u.in',
+    name: 'Global Music Video Hits',
+    description: 'Non-stop official HD music videos from India & worldwide',
+    platform: 'video', is_public: true,
+    videoIds: ['BddP6PYo2gs', '4NRXx6U8ABQ', 'JGwWNGJdvx8', 'Umqb9KENgmk', '34Na4j8AVgA'],
+  },
+  {
+    userEmail: 'kabir@music4u.in',
+    name: 'Night Drive Synth & EDM',
+    description: 'Highway synthwave, festival drops & upbeat pop',
+    platform: 'audio', is_public: true,
+    songNames: ['Midnight Autobahn', 'Sunset Drive', 'Electric Sky (Festival Mix)', 'Golden Hour Pop', 'Cyberpunk Rush'],
+  },
+  {
+    userEmail: 'kabir@music4u.in',
+    name: 'Curious Minds: Docs & Comedy',
+    description: 'Music science explainers, tech documentaries & stand-up breaks',
+    platform: 'video', is_public: true,
+    videoIds: ['HRE624795zU', '2Vv-BfVoq4g', 'aircAruvnKk', 'spUNpyF58BY', 'L_jWHffIx5E'],
+  },
+];
